@@ -1,6 +1,6 @@
-# 03 — Agent-to-Agent Handoff
+# Vobiz + LiveKit — Agent-to-Agent Handoff
 
-Demonstrates LiveKit's **native tool-handoff pattern** where the LLM decides to pass control to a specialist sub-agent by returning an `Agent` instance from a `@function_tool`.
+A Python sample that runs a multi-agent voice assistant over a real phone call: [Vobiz](https://vobiz.ai) SIP trunking carries the call, and LiveKit's **native tool-handoff pattern** lets the LLM pass control to a specialist sub-agent by returning an `Agent` instance from a `@function_tool`.
 
 ---
 
@@ -212,3 +212,22 @@ INFO  Account ID recorded: ACC-12345
 - [Agent Handoffs](https://docs.livekit.io/agents/logic/agents-handoffs/#tool-handoff)
 - [RunContext](https://docs.livekit.io/reference/python/livekit/agents/)
 - [ChatContext.copy](https://docs.livekit.io/reference/python/livekit/agents/llm/)
+
+---
+
+## Built by Team Vobiz
+
+[Vobiz](https://vobiz.ai) is a programmable voice & SIP-trunking platform for
+voice APIs, SIP trunking, and AI voice agents. This repository is built and
+maintained by the Vobiz team.
+
+**Maintainer:** Piyush Sahoo — [piyush@vobiz.ai](mailto:piyush@vobiz.ai) · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
+
+Questions, or want to talk through an integration? Open an issue on this repo,
+or reach out directly at [piyush@vobiz.ai](mailto:piyush@vobiz.ai).
+
+**Useful links:** [Docs](https://docs.vobiz.ai) · [API reference](https://docs.vobiz.ai/api-reference) · [Sign up](https://vobiz.ai)
+
+## License
+
+[MIT](./LICENSE) © Vobiz
