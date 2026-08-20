@@ -1,6 +1,6 @@
 """
-03 - Agent-to-Agent Handoff
-============================
+Agent-to-Agent Handoff
+======================
 Demonstrates LiveKit's native agent handoff mechanism where the LLM itself
 decides to transfer control to a specialized sub-agent by returning it from
 a tool function.
@@ -23,7 +23,6 @@ State management:
   across agent boundaries.
 """
 
-import asyncio
 import json
 import logging
 import os
@@ -207,7 +206,8 @@ class TriageAgent(Agent):
             acknowledge that and ask if there's anything else you can help with.
 
             Keep responses short and professional.
-            """
+            """,
+            **kwargs,
         )
 
     async def on_enter(self) -> None:
