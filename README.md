@@ -36,8 +36,8 @@ No tunnel or public URL is needed: the worker connects out to LiveKit.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Vobiz-Livekit-Agent-to-Agent-Handoff-Example.git
-cd Vobiz-Livekit-Agent-to-Agent-Handoff-Example
+git clone https://github.com/vobiz-ai/vobiz-livekit-agent-handoff.git
+cd vobiz-livekit-agent-handoff
 ```
 
 ### 2. Install the dependencies
@@ -143,14 +143,14 @@ The specialist greets you by the name you gave triage.
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/vobiz-livekit-agent-to-agent-handoff-example)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [LiveKit call transfer: send callers to staff](https://github.com/vobiz-ai/Vobiz-Livekit-Call-Transfer-Example): hand the call to a person instead, with SIP REFER.
-- [LiveKit all-in-one voice agent for Vobiz](https://github.com/vobiz-ai/Livekit-Vobiz-All-feature-Example): handoffs plus transfers, DTMF and AMD in one agent.
-- [LiveKit agent with CRM lookups and webhooks](https://github.com/vobiz-ai/Livekit-Vobiz-Webhook-Integration-Example): read and write your CRM during the call.
+- [LiveKit call transfer: send callers to staff](https://github.com/vobiz-ai/vobiz-livekit-call-transfer): hand the call to a person instead, with SIP REFER.
+- [LiveKit all-in-one voice agent for Vobiz](https://github.com/vobiz-ai/vobiz-livekit-all-features): handoffs plus transfers, DTMF and AMD in one agent.
+- [LiveKit agent with CRM lookups and webhooks](https://github.com/vobiz-ai/vobiz-livekit-webhooks): read and write your CRM during the call.
 - [LiveKit and Vobiz: real-time AI calls on SIP](https://www.vobiz.ai/docs/integrations/livekit): set up the Vobiz and LiveKit trunks.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Vobiz-Livekit-Agent-to-Agent-Handoff-Example/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-livekit-agent-handoff/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
